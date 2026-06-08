@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Garáž | Československé Legendy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>RETRO GARÁŽ</h1>
+            <p class="tagline">Katalog ikonických československých motocyklů</p>
+        </div>
+    </header>
+
+    <nav class="filter-nav">
+        <button class="filter-btn active" data-filter="all">Všechny stroje</button>
+        <button class="filter-btn" data-filter="jawa">Jawa / Pionýr</button>
+        <button class="filter-btn" data-filter="babetta">Babetta</button>
+        <button class="filter-btn" data-filter="cz">ČZ</button>
+    </nav>
+
+    <main class="container">
+        <section class="grid" id="moto-grid">
+            </section>
+    </main>
+
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="modal-text">
+                    <h2 id="modal-title"></h2>
+                    <p class="modal-meta"><strong>Výroba:</strong> <span id="modal-years"></span></p>
+                    <p class="modal-meta"><strong>Vyrobeno kusů:</strong> <span id="modal-count"></span></p>
+                    <h3>Jak se vyráběl & Historie</h3>
+                    <p id="modal-history"></p>
+                    <h3>Zajímavosti a popis</h3>
+                    <p id="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Retro Garáž • Vyrobeno s láskou k vůni benzínu a dvoutaktů</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
